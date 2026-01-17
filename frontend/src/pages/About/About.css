@@ -1,0 +1,120 @@
+/* General container styling */
+.about-container {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #1a73e8, #00d0ff); /* Softer gradient */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.about-heading {
+    font-size: 64px;
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.about-heading:hover {
+    transform: scale(1.1);
+}
+
+.about-main {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    width: 80%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+.about-content {
+    color: white;
+    font-size: 18px;
+    line-height: 1.6;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.about-content a {
+    color: #ffdf00; /* Highlighting links */
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px solid #ffdf00;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.about-content a:hover {
+    color: #fff;
+    border-bottom: 1px solid transparent;
+}
+
+.developer-info h4 {
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    margin-top: 30px;
+    text-decoration: underline;
+    font-size: 24px;
+    text-align: center;
+}
+
+.developer-info a {
+    color: #ffdf00;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.developer-info a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Add subtle hover effects for links */
+.about-content a,
+.developer-info a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 0;
+    transition: transform 0.2s;
+}
+
+.about-content a:hover,
+.developer-info a:hover {
+    transform: translateY(-3px);
+}
+
+/* Adding some animations */
+.about-container {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Buttons for external links */
+a.external-link {
+    background-color: #ffdf00;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a.external-link:hover {
+    background-color: white;
+    color: #ffdf00;
+}

@@ -1,0 +1,89 @@
+.yoga-container {
+    background: linear-gradient(100deg, #00a2ff, #00a2ff);
+    min-width: 100vw;
+    min-height: 100vw;
+}
+
+.secondary-btn {
+    position: relative;
+    left: 45%;
+    padding: 10px 20px 10px 20px;
+    border-radius: 5px;
+    border-color: rgba(125, 125, 125, 0.1);
+    border-width: 5px;
+    background-color: rgba(0, 0, 0,0.2);
+    box-shadow: 0px 0px 0px 0px;
+    color: white;
+}
+
+.secondary-btn2{
+    position: relative;
+    left: 55%;
+    top: 50px;
+    padding: 10px 20px 10px 20px;
+    border-radius: 5px;
+    border-color: rgba(125, 125, 125, 0.1);
+    border-width: 5px;
+    background-color: rgba(0, 0, 0,0.2);
+    box-shadow: 0px 0px 0px 0px;
+    color: white;
+}
+
+
+
+.secondary-btn:hover {
+    background-color: rgba(0, 0, 0,0.4);
+}
+
+.starting-contdown {
+    margin: auto;
+    border: 10px solid rgba(125, 125, 125, 0.5);
+    width: max-content;
+    padding: 10px 30px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0);
+    position: relative;
+    top: 45%;
+}
+.starting-contdown h1 {
+    color: white;
+}
+/* .pose-img {
+    position: relative;
+    right: 120px;
+    top: 180px;
+    bottom: 120px;
+    width: 40px;
+    aspect-ratio: 1;
+} */
+
+.performance-container {
+    display: flex;
+    padding: 20px;
+    position: absolute;
+    left: 150px;
+}
+
+
+.pose-performance1 {
+    margin: 0 auto;              /* Centers the element horizontally */
+    background-color: white;
+    border-radius: 8px;
+    padding: 40px;
+    position: relative;           /* Allows positioning adjustments */
+    top: 20px;                    /* Moves the element down from the top */
+    width: fit-content;           /* Adjust width based on the content */
+    right: 45vw;
+}
+
+.pose-performance1 h4 {
+    color: rgba(0,0,0,0.7);
+}
+
+#webcam {
+    transform: rotateY(180deg);
+}
+
+#my-canvas {
+    transform: rotateY(180deg);
+}
